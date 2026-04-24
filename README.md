@@ -6,6 +6,8 @@ Sigma Octantis and its surrounding pattern stars (~magnitude 5.4–6.6) are noto
 
 Originally developed for use with [Claude Desktop](https://claude.ai/download), but should work with any MCP-compatible client.
 
+![Annotated PoleMaster frame showing Sigma Octantis and pattern stars](docs/example_annotated.png)
+
 ## What it does
 
 Four tools exposed over MCP:

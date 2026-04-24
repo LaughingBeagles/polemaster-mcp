@@ -44,3 +44,8 @@ Thumbs.db
 # Local config / backups
 *.bak
 local_config.*
+
+# Allow images shipped in the docs folder
+!docs/
+!docs/*.png
+!docs/*.bmp
