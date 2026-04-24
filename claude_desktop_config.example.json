@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "polemaster_mcp": {
+      "command": "C:/path/to/polemaster-mcp/.venv/Scripts/fastmcp.exe",
+      "args": ["run", "C:/path/to/polemaster-mcp/polemaster_mcp.py"],
+      "env": {
+        "ASTAP_PATH": "C:/Program Files/astap/astap.exe",
+        "POLEMASTER_FRAMES": "D:/PoleMaster_Frames"
+      }
+    }
+  }
+}

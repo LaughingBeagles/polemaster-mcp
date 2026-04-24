@@ -1,0 +1,46 @@
+# Byte-compiled / optimised files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plate-solve artefacts (generated per-frame by ASTAP)
+*.wcs
+*.ini
+*.axy
+*.rdls
+*.corr
+*.match
+*.solved
+
+# Sample / test PoleMaster frames (too large for repo)
+*.bmp
+*.BMP
+*.fits
+*.FITS
+
+# Annotated output
+*_annotated.png
+
+# Local config / backups
+*.bak
+local_config.*
